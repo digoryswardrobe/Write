@@ -87,8 +87,9 @@
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return null;
       try {
-        // Let sounds play even when the iPhone's silent switch is on (Safari 17+).
-        if (navigator.audioSession) navigator.audioSession.type = "playback";
+        // "ambient" lets the knocks play over music from another app instead of stopping it
+        // (Safari 17+). Trade-off: the knocks now follow the iPhone's silent switch.
+        if (navigator.audioSession) navigator.audioSession.type = "ambient";
       } catch (e) {}
       audio = new AC();
       master = audio.createGain();

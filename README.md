@@ -102,7 +102,7 @@ Change each activity's length, edit/add/remove the encouraging messages, turn th
 ## Good to know
 
 - **Keep the app open and on screen while timing.** Phones pause web apps when the screen locks or you switch to another app, so sounds can't play then. The time itself always stays correct — when you come back, the countdown catches up, and if time ran out you'll see "Time's up".
-- **Sound on iPhone:** turn the volume up. On recent iPhones the app plays even with the silent switch on; on older ones, flip the silent switch off.
+- **Sound on iPhone:** turn the volume up and make sure the silent switch is off. Music or podcasts from another app keep playing while the timer is open; the knocks play over them.
 - **Sound needs one tap first** — any tap (like choosing a timer) wakes up the sound.
 
 ### Updating the app later

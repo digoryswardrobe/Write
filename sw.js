@@ -2,7 +2,7 @@
    Strategy: try the network first (so updates you upload show up),
    and fall back to the saved copy when you're offline. */
 
-var CACHE = "writing-timers-v4";
+var CACHE = "writing-timers-v5";
 var FILES = [
   "./",
   "./index.html",
